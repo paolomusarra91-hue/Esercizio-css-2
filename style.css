@@ -1,0 +1,30 @@
+ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+li {
+      text-decoration: none; 
+      list-style-type: none;
+}
+
+
+li:hover {
+    border-bottom: 2px solid goldenrod;
+}
+
+/* Perchè l'hover mi fa muovere verso il basso il resto della pagina? */
+
+.flex {
+    display: flex;
+}
+
+.lar {
+    width: 60%;
+}
+
+.yellow {
+    background-color: yellow;
+    height: 300px;
+    width: 300px;
+}
